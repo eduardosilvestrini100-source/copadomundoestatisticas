@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⚽ Copa do Mundo FIFA 2026 - Informações Oficiais</title>
+    <link rel="stylesheet" href="templatemo-graph-page.css" />
+    <!-- 
+
+TemplateMo 602 Graph Page
+
+https://templatemo.com/tm-602-graph-page
+
+-->
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          <div class="logo-icon">⚽</div>
+          <span class="logo-text">Copa 2026</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Início</a></li>
+          <li><a href="#dashboard">Seleções</a></li>
+          <li><a href="#analytics">Estatísticas</a></li>
+          <li><a href="#reports">Destaques</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+        <a
+          href="https://www.google.com/search"
+          target="_blank"
+          rel="noopener"
+          title="Search"
+        >
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </a>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <ul class="nav-links-mobile" id="navLinksMobile">
+        <li><a href="#home" class="active">Início</a></li>
+        <li><a href="#dashboard">Seleções</a></li>
+        <li><a href="#analytics">Estatísticas</a></li>
+        <li><a href="#reports">Destaques</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="geometric-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+        <div class="shape shape4"></div>
+        <div class="shape shape5"></div>
+        <div class="shape shape6"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>🌎 Copa do Mundo<br />FIFA 2026</h1>
+          <p>
+            Acompanhe todas as informações da maior competição de futebol do
+            planeta. Estatísticas em tempo real, tabela de classificação,
+            artilharia, calendário de jogos e muito mais. 48 seleções, 104
+            partidas e um único destino: a glória.
+          </p>
+          <a href="#dashboard" class="cta-button">Acompanhar Campeonato</a>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="images/copa.webp"
+            alt="Copa do Mundo 2026"
+            class="hero-image"
+            style="
+              max-width: 360px;
+              width: 100%;
+              border-radius: 12px;
+              box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+              display: block;
+              margin: 0 auto;
+            "
+          />
+          <div class="city-container">
+            <div class="building building1">
+              <div class="building-fill"></div>
+              <div class="building-windows"></div>
+            </div>
+            <div class="building building2">
+              <div class="building-fill"></div>
+              <div class="building-windows"></div>
+            </div>
+            <div class="building building3">
+              <div class="building-fill"></div>
+              <div class="building-windows"></div>
+            </div>
+            <div class="building building4">
+              <div class="building-fill"></div>
+              <div class="building-windows"></div>
+            </div>
+            <div class="neon-line neon-line1"></div>
+            <div class="neon-line neon-line2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section" id="dashboard">
+      <div class="dashboard-container">
+        <h2 class="section-title">📊 Visão Geral do Torneio</h2>
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">⚽</div>
+              <div class="stat-title">Total de Gols</div>
+            </div>
+            <div class="stat-value">247</div>
+            <div class="stat-description">
+              Número total de gols marcados durante a competição.
+            </div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart1"></canvas>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">👥</div>
+              <div class="stat-title">Público Presente</div>
+            </div>
+            <div class="stat-value">5,8M</div>
+            <div class="stat-description">
+              Torcedores presentes nos estádios durante o torneio.
+            </div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart2"></canvas>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">🎯</div>
+              <div class="stat-title">Precisão de Finalizações</div>
+            </div>
+            <div class="stat-value">91,2%</div>
+            <div class="stat-description">
+              Média das finalizações certas das seleções participantes.
+            </div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart3"></canvas>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">🏆</div>
+              <div class="stat-title">Partidas Disputadas</div>
+            </div>
+            <div class="stat-value">104</div>
+            <div class="stat-description">
+              Total de jogos programados para a Copa do Mundo 2026.
+            </div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart4"></canvas>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">🌍</div>
+              <div class="stat-title">Seleções Participantes</div>
+            </div>
+            <div class="stat-value">48</div>
+            <div class="stat-description">
+              Maior número de equipes da história do torneio.
+            </div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart5"></canvas>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon">⚡</div>
+              <div class="stat-title">Média de Gols por Jogo</div>
+            </div>
+            <div class="stat-value">2,8</div>
+            <div class="stat-description">Média geral de gols por partida.</div>
+            <div class="stat-chart">
+              <canvas class="mini-chart" id="miniChart6"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section class="analytics-section" id="analytics">
+      <div class="dashboard-container">
+        <h2 class="section-title">📈 Estatísticas Avançadas</h2>
+
+        <!-- Key Metrics Overview -->
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">1,2B</div>
+            <div class="metric-label">Visualizações Globais</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">340M</div>
+            <div class="metric-label">Espectadores Únicos</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">98%</div>
+            <div class="metric-label">Taxa de Engajamento</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">73%</div>
+            <div class="metric-label">Retorno de Audiência</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">95</div>
+            <div class="metric-label">Índice de Popularidade</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">12M</div>
+            <div class="metric-label">Interações Diárias</div>
+          </div>
+        </div>
+
+        <!-- Chart Cards -->
+        <div class="charts-grid">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3 class="chart-title">� Desempenho das Seleções</h3>
+              <div class="chart-options">
+                <span class="chart-option active">Grupos</span>
+                <span class="chart-option">Oitavas</span>
+                <span class="chart-option">Final</span>
+              </div>
+            </div>
+            <div class="chart-container">
+              <div class="bar-chart" id="barChart">
+                <div class="bar" style="height: 85%">
+                  <span class="bar-value">89</span>
+                  <span class="bar-label">🇧🇷 Brasil</span>
+                </div>
+                <div class="bar" style="height: 80%">
+                  <span class="bar-value">85</span>
+                  <span class="bar-label">🇦🇷 Argentina</span>
+                </div>
+                <div class="bar" style="height: 78%">
+                  <span class="bar-value">83</span>
+                  <span class="bar-label">🇫🇷 França</span>
+                </div>
+                <div class="bar" style="height: 75%">
+                  <span class="bar-value">80</span>
+                  <span class="bar-label">🇪🇸 Espanha</span>
+                </div>
+                <div class="bar" style="height: 72%">
+                  <span class="bar-value">78</span>
+                  <span class="bar-label">🇩🇪 Alemanha</span>
+                </div>
+                <div class="bar" style="height: 68%">
+                  <span class="bar-value">75</span>
+                  <span class="bar-label">🇵🇹 Portugal</span>
+                </div>
+                <div class="bar" style="height: 65%">
+                  <span class="bar-value">72</span>
+                  <span class="bar-label">🇮🇹 Itália</span>
+                </div>
+                <div class="bar" style="height: 60%">
+                  <span class="bar-value">68</span>
+                  <span class="bar-label">🇳🇱 Holanda</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3 class="chart-title">🌍 Distribuição dos Torcedores</h3>
+              <div class="chart-options">
+                <span class="chart-option active">Por Região</span>
+                <span class="chart-option">Por País</span>
+                <span class="chart-option">Por Cidade</span>
+              </div>
+            </div>
+            <div class="chart-container">
+              <div class="line-chart">
+                <svg class="line-chart-svg" viewBox="0 0 500 300">
+                  <defs>
+                    <linearGradient
+                      id="gradient"
+                      x1="0%"
+                      y1="0%"
+                      x2="0%"
+                      y2="100%"
+                    >
+                      <stop
+                        offset="0%"
+                        style="stop-color: #ffd700; stop-opacity: 0.5"
+                      />
+                      <stop
+                        offset="100%"
+                        style="stop-color: #ffd700; stop-opacity: 0"
+                      />
+                    </linearGradient>
+                  </defs>
+                  <!-- Grid lines -->
+                  <line
+                    x1="0"
+                    y1="50"
+                    x2="500"
+                    y2="50"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="100"
+                    x2="500"
+                    y2="100"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="150"
+                    x2="500"
+                    y2="150"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="200"
+                    x2="500"
+                    y2="200"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="250"
+                    x2="500"
+                    y2="250"
+                    class="chart-grid-line"
+                  />
+
+                  <!-- Area -->
+                  <path
+                    d="M 0,200 L 62,180 L 125,150 L 187,170 L 250,120 L 312,140 L 375,100 L 437,130 L 500,110 L 500,300 L 0,300 Z"
+                    class="chart-area"
+                  />
+
+                  <!-- Line -->
+                  <path
+                    d="M 0,200 L 62,180 L 125,150 L 187,170 L 250,120 L 312,140 L 375,100 L 437,130 L 500,110"
+                    class="chart-line"
+                  />
+
+                  <!-- Dots -->
+                  <circle cx="0" cy="200" class="chart-dot" />
+                  <circle cx="62" cy="180" class="chart-dot" />
+                  <circle cx="125" cy="150" class="chart-dot" />
+                  <circle cx="187" cy="170" class="chart-dot" />
+                  <circle cx="250" cy="120" class="chart-dot" />
+                  <circle cx="312" cy="140" class="chart-dot" />
+                  <circle cx="375" cy="100" class="chart-dot" />
+                  <circle cx="437" cy="130" class="chart-dot" />
+                  <circle cx="500" cy="110" class="chart-dot" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3 class="chart-title">�️ Cidades-Sede</h3>
+              <div class="chart-options">
+                <span class="chart-option active">Estados Unidos</span>
+                <span class="chart-option">Canadá</span>
+                <span class="chart-option">México</span>
+              </div>
+            </div>
+            <div class="chart-container">
+              <div class="bar-chart">
+                <div
+                  class="bar"
+                  style="
+                    height: 85%;
+                    background: linear-gradient(
+                      180deg,
+                      #0a1f44 0%,
+                      #c8102e 100%
+                    );
+                  "
+                >
+                  <span class="bar-value">11</span>
+                  <span class="bar-label">🇺🇸 EUA</span>
+                </div>
+                <div
+                  class="bar"
+                  style="
+                    height: 25%;
+                    background: linear-gradient(
+                      180deg,
+                      #ffd700 0%,
+                      #2e8b57 100%
+                    );
+                  "
+                >
+                  <span class="bar-value">2</span>
+                  <span class="bar-label">🇨🇦 Canadá</span>
+                </div>
+                <div
+                  class="bar"
+                  style="
+                    height: 35%;
+                    background: linear-gradient(
+                      180deg,
+                      #c8102e 0%,
+                      #ffd700 100%
+                    );
+                  "
+                >
+                  <span class="bar-value">3</span>
+                  <span class="bar-label">🇲🇽 México</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3 class="chart-title">📱 Dispositivos Utilizados</h3>
+              <div class="chart-options">
+                <span class="chart-option active">Este Torneio</span>
+                <span class="chart-option">Torneio Anterior</span>
+                <span class="chart-option">Projeção</span>
+              </div>
+            </div>
+            <div class="chart-container">
+              <div class="line-chart">
+                <svg class="line-chart-svg" viewBox="0 0 500 300">
+                  <defs>
+                    <linearGradient
+                      id="gradient2"
+                      x1="0%"
+                      y1="0%"
+                      x2="0%"
+                      y2="100%"
+                    >
+                      <stop
+                        offset="0%"
+                        style="stop-color: #c8102e; stop-opacity: 0.5"
+                      />
+                      <stop
+                        offset="100%"
+                        style="stop-color: #c8102e; stop-opacity: 0"
+                      />
+                    </linearGradient>
+                  </defs>
+                  <!-- Grid lines -->
+                  <line
+                    x1="0"
+                    y1="60"
+                    x2="500"
+                    y2="60"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="120"
+                    x2="500"
+                    y2="120"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="180"
+                    x2="500"
+                    y2="180"
+                    class="chart-grid-line"
+                  />
+                  <line
+                    x1="0"
+                    y1="240"
+                    x2="500"
+                    y2="240"
+                    class="chart-grid-line"
+                  />
+
+                  <!-- Mobile Line -->
+                  <path
+                    d="M 0,100 L 71,90 L 142,80 L 214,75 L 285,70 L 357,65 L 428,60 L 500,55"
+                    stroke="#C8102E"
+                    stroke-width="2"
+                    fill="none"
+                    filter="drop-shadow(0 0 10px rgba(200, 16, 46, 0.5))"
+                  />
+
+                  <!-- Desktop Line -->
+                  <path
+                    d="M 0,220 L 71,210 L 142,200 L 214,190 L 285,185 L 357,180 L 428,175 L 500,170"
+                    stroke="#FFD700"
+                    stroke-width="2"
+                    fill="none"
+                    filter="drop-shadow(0 0 10px rgba(255, 215, 0, 0.5))"
+                  />
+
+                  <!-- Mobile dots -->
+                  <circle cx="0" cy="100" r="4" fill="#C8102E" />
+                  <circle cx="71" cy="90" r="4" fill="#C8102E" />
+                  <circle cx="142" cy="80" r="4" fill="#C8102E" />
+                  <circle cx="214" cy="75" r="4" fill="#C8102E" />
+                  <circle cx="285" cy="70" r="4" fill="#C8102E" />
+                  <circle cx="357" cy="65" r="4" fill="#C8102E" />
+                  <circle cx="428" cy="60" r="4" fill="#C8102E" />
+                  <circle cx="500" cy="55" r="4" fill="#C8102E" />
+
+                  <!-- Desktop dots -->
+                  <circle cx="0" cy="220" r="4" fill="#FFD700" />
+                  <circle cx="71" cy="210" r="4" fill="#FFD700" />
+                  <circle cx="142" cy="200" r="4" fill="#FFD700" />
+                  <circle cx="214" cy="190" r="4" fill="#FFD700" />
+                  <circle cx="285" cy="185" r="4" fill="#FFD700" />
+                  <circle cx="357" cy="180" r="4" fill="#FFD700" />
+                  <circle cx="428" cy="175" r="4" fill="#FFD700" />
+                  <circle cx="500" cy="170" r="4" fill="#FFD700" />
+
+                  <!-- Labels -->
+                  <text x="20" y="50" fill="#C8102E" font-size="12">
+                    Mobile: 68%
+                  </text>
+                  <text x="20" y="35" fill="#FFD700" font-size="12">
+                    Desktop: 22%
+                  </text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section class="reports-section" id="reports">
+      <div class="dashboard-container">
+        <h2 class="section-title">🏆 Destaques da Copa</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-icon">⚽</div>
+            <h3 class="info-title">Artilheiro do Torneio</h3>
+            <div class="info-value">12</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Gols marcados pelo melhor atacante do torneio.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🧤</div>
+            <h3 class="info-title">Melhor Goleiro</h3>
+            <div class="info-value">89%</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Defesas realizadas durante o torneio.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🎯</div>
+            <h3 class="info-title">Melhor Assistente</h3>
+            <div class="info-value">10</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Assistências do jogador destaque em criações.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🚀</div>
+            <h3 class="info-title">Jogador Revelação</h3>
+            <div class="info-value">⭐⭐⭐</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Maior destaque jovem da competição.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📊</div>
+            <h3 class="info-title">Posse Média de Bola</h3>
+            <div class="info-value">57%</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Média geral de posse de bola no torneio.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌎</div>
+            <h3 class="info-title">Alcance Mundial</h3>
+            <div class="info-value">210</div>
+            <p style="font-size: 14px; color: #a0a0a0">
+              Países transmitindo o evento oficial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="dashboard-container">
+        <h2 class="section-title">📞 Contato</h2>
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h3 style="margin-bottom: 30px; font-size: 24px">
+              Envie sua Mensagem
+            </h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Nome Completo</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Assunto</label>
+                <input type="text" id="subject" name="subject" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Mensagem</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  placeholder="Conte-nos como podemos ajudá-lo..."
+                ></textarea>
+              </div>
+              <button type="submit" class="cta-button" style="width: 100%">
+                Enviar Mensagem
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h3>Informações de Contato</h3>
+
+            <a
+              href="mailto:info@worldcup2026.com"
+              class="contact-item"
+              style="text-decoration: none; color: inherit"
+            >
+              <div class="contact-icon">📧</div>
+              <div class="contact-details">
+                <h4>E-mail</h4>
+                <p>info@worldcup2026.com<br />suporte@worldcup2026.com</p>
+              </div>
+            </a>
+
+            <a
+              href="tel:+18008342026"
+              class="contact-item"
+              style="text-decoration: none; color: inherit"
+            >
+              <div class="contact-icon">📞</div>
+              <div class="contact-details">
+                <h4>Telefone</h4>
+                <p>+1 (800) FIFA-2026<br />Disponível 24/7</p>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-details">
+                <h4>Sede do Evento</h4>
+                <p>Estados Unidos • Canadá • México</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div class="contact-details">
+                <h4>Atendimento</h4>
+                <p>24 horas durante a competição</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <p class="copyright">
+          ⚽ © 2026 Copa do Mundo FIFA 2026 - A maior celebração do futebol
+          mundial 🏆🌎 | Informações Oficiais do Torneio
+        </p>
+      </div>
+    </footer>
+
+    <script src="templatemo-graph-script.js"></script>
+  </body>
+</html>
